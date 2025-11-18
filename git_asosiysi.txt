@@ -1,0 +1,42 @@
+# Gitni konfiguratsiya qilish
+git config --global user.name "Ismingiz"
+git config --global user.email "email@manzil.com"
+
+# Yangi repository yaratish
+mkdir my_project
+cd my_project
+git init
+
+# Fayl yaratish va uni Git'ga qo'shish
+touch README.md
+git add .
+
+# O'zgarishlarni commit qilish
+git commit -m "Birinchi commit, README faylini qo'shdim"
+
+# Masofaviy repositoryni qo'shish (GitHub'da repository yaratib, URLni oling)
+git remote add origin https://github.com/username/my_project.git
+
+# O'zgarishlarni masofaviy repositoryga push qilish
+git push -u origin main
+
+# Yangi branch yaratish va unga o'tish
+git checkout -b feature-1
+
+# Branchlarni birlashtirish (merge)
+git checkout main
+git merge feature-1
+
+# O'zgarishlarni masofaviy repositoryga yuborish
+git push origin main
+
+# Git statusini tekshirish
+git status
+
+# Git commit tarixini ko'rish
+git log
+
+# Branchni o'chirish
+git branch -d feature-1
+# Agar branchni majburiy o'chirish kerak bo'lsa
+git branch -D feature-1

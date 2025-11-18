@@ -1,0 +1,40 @@
+avval git urnatilgan bulishi va ketma ketlik 
+
+git config --global user.name "Ismingiz"
+git config --global user.email "email@manzil.com"
+ 
+git pull origin main
+
+mkdir my_project
+cd my_project
+ 
+git init
+ 
+touch README.md
+
+
+git add README.md
+
+git add .
+
+git commit -m "Birinchi commit, README faylini qo'shdim"
+
+git branch feature-1
+git checkout feature-1
+
+git checkout -b feature-1
+
+
+git checkout main
+
+git merge feature-1
+
+
+git remote add origin https://github.com/username/my_project.git
+
+git push -u origin main
+
+
+agar uzimni Pc ga yuklamoqchi bulsam
+git pull origin main
+
